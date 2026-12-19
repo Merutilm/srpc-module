@@ -2,6 +2,8 @@
 Segment-based Recursive Pattern-approximate Compression.<br/>
 Header-only lightweight module
 
+Currently, only pattern matches starting at index 1 are compressed
+
 ## Usage
 Compress while generating, iterate without decompressing
 
