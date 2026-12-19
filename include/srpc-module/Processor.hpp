@@ -7,7 +7,9 @@
 
 #include <cassert>
 #include "Data.hpp"
-#include "../src/Segment.hpp"
+#include "Segment.hpp"
+#include "Utils.hpp"
+
 namespace merutilm::SRPC {
 
     // Segment-based Recursive Pattern-approximate Compression (SRPC)
@@ -175,4 +177,4 @@ namespace merutilm::SRPC {
             }
         }
     }
-} // namespace merutilm::rff2
+} // namespace merutilm::SRPC

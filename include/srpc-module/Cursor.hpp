@@ -6,7 +6,7 @@
 #include <algorithm>
 #include <cassert>
 #include "Segment.hpp"
-#include "../Utils.hpp"
+#include "Utils.hpp"
 
 
 namespace merutilm::SRPC {
@@ -196,4 +196,4 @@ namespace merutilm::SRPC {
     void Cursor<Index>::popEndedSegments(Segment<Index> *&topPtr) {
         Utils::popEndedSegments(topPtr, currentIndexSegmentStack, refIndex);
     }
-} // namespace merutilm::rff2
+} // namespace merutilm::SRPC

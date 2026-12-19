@@ -29,4 +29,4 @@ namespace merutilm::SRPC {
             return data.compressedArray[Cursor<Index>::calcRefIndexFast(i)];
         }
     };
-} // namespace merutilm::rff2
+} // namespace merutilm::SRPC
