@@ -10,17 +10,17 @@
 #include <string>
 #include <vector>
 
-#include "DataView.hpp"
+#include "../include/DataView.hpp"
 
 namespace merutilm::SRPC::itt { using ref = uint64_t; }
 #define SRPC_COPY_STATS
 #include "Unit.hpp"
 #include "Segment.hpp"
 #include "Data.hpp"
-#include "Utils.hpp"
-#include "Processor.hpp"
-#include "Cursor.hpp"
-#include "DataView.hpp"
+#include "../include/Utils.hpp"
+#include "../include/Processor.hpp"
+#include "../include/Cursor.hpp"
+#include "../include/DataView.hpp"
 
 using namespace merutilm::SRPC;
 using Index = uint64_t;
