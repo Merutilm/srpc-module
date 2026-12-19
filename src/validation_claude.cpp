@@ -18,8 +18,8 @@ namespace merutilm::SRPC::itt { using ref = uint64_t; }
 #include "Segment.hpp"
 #include "Data.hpp"
 #include "../include/Utils.hpp"
-#include "../include/Processor.hpp"
-#include "../include/Cursor.hpp"
+#include "../include/srpc-module/Processor.hpp"
+#include "../include/srpc-module/Cursor.hpp"
 #include "../include/DataView.hpp"
 
 using namespace merutilm::SRPC;
