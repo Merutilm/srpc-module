@@ -6,7 +6,7 @@
 #include <cstdint>
 
 
-namespace merutilm::srpc {
+namespace merutilm::SRPC {
     /**
      * <b>SRPC Unit</b>
      * <br/>

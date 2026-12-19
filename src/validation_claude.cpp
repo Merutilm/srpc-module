@@ -10,7 +10,7 @@
 
 #include "DataView.hpp"
 
-namespace merutilm::srpc::itt { using ref = uint64_t; }
+namespace merutilm::SRPC::itt { using ref = uint64_t; }
 #define SRPC_COPY_STATS
 #include "Unit.hpp"
 #include "Segment.hpp"
@@ -20,7 +20,7 @@ namespace merutilm::srpc::itt { using ref = uint64_t; }
 #include "Cursor.hpp"
 #include "DataView.hpp"
 
-using namespace merutilm::srpc;
+using namespace merutilm::SRPC;
 using Index = uint64_t;
 using Elem = int64_t;
 

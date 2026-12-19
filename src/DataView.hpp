@@ -5,7 +5,7 @@
 #pragma once
 #include "Cursor.hpp"
 #include "Data.hpp"
-namespace merutilm::srpc {
+namespace merutilm::SRPC {
 
     template<typename Index, typename Element>
     class DataView : public Cursor<Index> {

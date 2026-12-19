@@ -8,7 +8,7 @@
 #include <cassert>
 #include "Data.hpp"
 #include "Segment.hpp"
-namespace merutilm::srpc {
+namespace merutilm::SRPC {
 
     // Segment-based Recursive Pattern-approximate Compression (SRPC)
     template<typename Index, typename Element, typename Approx>

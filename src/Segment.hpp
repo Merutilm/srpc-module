@@ -4,7 +4,7 @@
 
 #pragma once
 
-namespace merutilm::srpc {
+namespace merutilm::SRPC {
     template<typename Index>
     struct Segment {
         Index remained = 0;

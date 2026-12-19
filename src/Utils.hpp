@@ -18,7 +18,7 @@
  *
  * <b>NOTE : It was get 10% ~ 20% performance improvement by moving all the methods to the header file.</b>
  */
-namespace merutilm::srpc::Utils {
+namespace merutilm::SRPC::Utils {
     /**
      * Checks whether the given index is independent. <br/>
      * The time complexity is @code O(log N)@endcode because it uses binary-search.

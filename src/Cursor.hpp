@@ -9,7 +9,7 @@
 #include "Utils.hpp"
 
 
-namespace merutilm::srpc {
+namespace merutilm::SRPC {
     template<typename Index>
     class Cursor {
     protected:

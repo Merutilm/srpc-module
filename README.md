@@ -1,32 +1,30 @@
 # srpc-module
-Segment-based Recursive Pattern-approximate Compression
+Segment-based Recursive Pattern-approximate Compression.<br/>
+Header-only lightweight module
 
-
-
-
-# Usage
+## Usage
 Compress while generating, iterate without decompressing
 
-## SRPCProcessor
-compressed array generator.
+`SRPC::Processor`
+compressed array generator. <br/>
 
-## SRPCUtils
+`SRPC::Utils`
 some utilities
 
-## SRPCSegment
+`SRPC::Segment`
 internal struct of everything
 
-## SRPCData 
+`SRPC::Data`
 compressed array
 
-## SRPCCursor
+`SRPC::Cursor`
 transform uncompressed index to compressed index 
 
-## SRPCDataView
+`SRPC::DataView`
 data + cursor
 
-# AI
-- Code generation : None
+## AI
+- Code-generation : None
 - Algorithm : None
 - Debugging : None
-- Benchmarking : Claude Sonnet 5.5
+- Validating : Claude Sonnet 5.5

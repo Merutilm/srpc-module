@@ -6,7 +6,7 @@
 #include <vector>
 
 #include "Unit.hpp"
-namespace merutilm::srpc {
+namespace merutilm::SRPC {
     template<typename Index, typename Element>
     struct Data {
         Index uncompressedSize = 0;
